@@ -5,6 +5,23 @@
 
 **Run a fleet of AI coding agents from one chat window.**
 
+![One developer directs four managers, each with its own team of coding agents.](assets/hero.gif)
+
+Run agents on a remote machine to keep them working while your laptop sleeps. Local agents pause with it.
+
+<p align="center">
+  <img src="assets/01-offline.gif" width="370" alt="Remote agents keep coding after you close your laptop.">
+  <img src="assets/02-duo.gif" width="370" alt="Claude Code and Codex work on the same team.">
+</p>
+
+You define the steps in TOML. dockwright ships without a preset pipeline.
+
+![Three repositories move through review and testing. A failed test sends just one back for a fix before approval and release.](assets/pipeline.gif)
+
+<p align="center">
+  <img src="assets/demo-v2.gif" width="700" alt="Terminal recording of a manager starting three jobs in parallel.">
+</p>
+
 dockwright turns a Claude Code session into a *manager* that spawns, supervises, and coordinates *worker* sessions — Claude Code or Codex CLIs, each in its own tmux window. Workers are full processes with their own context, tools, and transcript, not in-process subagents: they run in parallel, survive your chat, and stay inspectable in plain tmux. You talk to the manager; the manager runs the fleet.
 
 ## Quickstart
